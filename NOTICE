@@ -1,0 +1,22 @@
+PostStay Intelligence Platform
+Copyright 2026 Amerigo Di Maria
+
+1. Software License
+The application source code and privacy-by-design architecture of PostStay
+Intelligence Platform are licensed under the Apache License, Version 2.0
+(see LICENSE).
+
+2. Nominative Trademark & Non-Affiliation Disclaimer
+Hospitality property names, brands, and PMS platforms referenced in demo seed
+data and architectural scenarios (including Villa d'Este, Aman Venice, Belmond
+Hotel Caruso, Borgo Egnazia, Forestis Dolomites, Oracle Opera Cloud, and Mews)
+are trademarks or registered trademarks of their respective owners. All guest
+personas and stay reviews in the showcase are synthetic scenarios created for
+architectural demonstration; no affiliation, sponsorship, or endorsement by any
+named hospitality group or vendor is implied.
+
+3. Bundled Reference Documents
+Supplemental background documents in the repository root (`PMS Integration
+Connector Architecture.pdf` and `Tourism Staff Tool.docx`) are provided for
+architectural evaluation context only and are excluded from third-party
+commercial redistribution under Apache-2.0.
